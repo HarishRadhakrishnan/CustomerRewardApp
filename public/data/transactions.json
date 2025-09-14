@@ -1,0 +1,374 @@
+[
+  {
+    "customerId": "C001",
+    "transactionId": "T001",
+    "amount": 134.37,
+    "date": "2025-06-01"
+  },
+  {
+    "customerId": "C001",
+    "transactionId": "T002",
+    "amount": 34.93,
+    "date": "2025-09-08"
+  },
+  {
+    "customerId": "C001",
+    "transactionId": "T003",
+    "amount": 259.16,
+    "date": "2025-08-13"
+  },
+  {
+    "customerId": "C001",
+    "transactionId": "T004",
+    "amount": 84.84,
+    "date": "2025-06-17"
+  },
+  {
+    "customerId": "C002",
+    "transactionId": "T005",
+    "amount": 213.3,
+    "date": "2025-07-06"
+  },
+  {
+    "customerId": "C002",
+    "transactionId": "T006",
+    "amount": 80.09,
+    "date": "2025-08-11"
+  },
+  {
+    "customerId": "C002",
+    "transactionId": "T007",
+    "amount": 177.62,
+    "date": "2025-08-02"
+  },
+  {
+    "customerId": "C003",
+    "transactionId": "T008",
+    "amount": 294.96,
+    "date": "2025-06-05"
+  },
+  {
+    "customerId": "C003",
+    "transactionId": "T009",
+    "amount": 131.77,
+    "date": "2025-06-01"
+  },
+  {
+    "customerId": "C003",
+    "transactionId": "T010",
+    "amount": 240.83,
+    "date": "2025-08-15"
+  },
+  {
+    "customerId": "C003",
+    "transactionId": "T011",
+    "amount": 220.42,
+    "date": "2025-08-13"
+  },
+  {
+    "customerId": "C003",
+    "transactionId": "T012",
+    "amount": 53.6,
+    "date": "2025-08-13"
+  },
+  {
+    "customerId": "C004",
+    "transactionId": "T013",
+    "amount": 61.06,
+    "date": "2025-08-11"
+  },
+  {
+    "customerId": "C004",
+    "transactionId": "T014",
+    "amount": 224.39,
+    "date": "2025-06-25"
+  },
+  {
+    "customerId": "C004",
+    "transactionId": "T015",
+    "amount": 42.07,
+    "date": "2025-07-23"
+  },
+  {
+    "customerId": "C004",
+    "transactionId": "T016",
+    "amount": 170.3,
+    "date": "2025-09-04"
+  },
+  {
+    "customerId": "C004",
+    "transactionId": "T017",
+    "amount": 239.05,
+    "date": "2025-06-24"
+  },
+  {
+    "customerId": "C005",
+    "transactionId": "T018",
+    "amount": 159.54,
+    "date": "2025-06-18"
+  },
+  {
+    "customerId": "C005",
+    "transactionId": "T019",
+    "amount": 169.05,
+    "date": "2025-06-14"
+  },
+  {
+    "customerId": "C005",
+    "transactionId": "T020",
+    "amount": 34.83,
+    "date": "2025-06-03"
+  },
+  {
+    "customerId": "C005",
+    "transactionId": "T021",
+    "amount": 259.62,
+    "date": "2025-06-06"
+  },
+  {
+    "customerId": "C005",
+    "transactionId": "T022",
+    "amount": 148.8,
+    "date": "2025-08-22"
+  },
+  {
+    "customerId": "C006",
+    "transactionId": "T023",
+    "amount": 68.72,
+    "date": "2025-06-03"
+  },
+  {
+    "customerId": "C006",
+    "transactionId": "T024",
+    "amount": 36.71,
+    "date": "2025-06-14"
+  },
+  {
+    "customerId": "C006",
+    "transactionId": "T025",
+    "amount": 85.01,
+    "date": "2025-06-14"
+  },
+  {
+    "customerId": "C006",
+    "transactionId": "T026",
+    "amount": 257.01,
+    "date": "2025-09-04"
+  },
+  {
+    "customerId": "C007",
+    "transactionId": "T027",
+    "amount": 149.33,
+    "date": "2025-07-12"
+  },
+  {
+    "customerId": "C007",
+    "transactionId": "T028",
+    "amount": 172.08,
+    "date": "2025-09-02"
+  },
+  {
+    "customerId": "C007",
+    "transactionId": "T029",
+    "amount": 277.03,
+    "date": "2025-08-25"
+  },
+  {
+    "customerId": "C007",
+    "transactionId": "T030",
+    "amount": 271.99,
+    "date": "2025-08-11"
+  },
+  {
+    "customerId": "C007",
+    "transactionId": "T031",
+    "amount": 118.91,
+    "date": "2025-07-09"
+  },
+  {
+    "customerId": "C008",
+    "transactionId": "T032",
+    "amount": 281.94,
+    "date": "2025-07-01"
+  },
+  {
+    "customerId": "C008",
+    "transactionId": "T033",
+    "amount": 76.25,
+    "date": "2025-07-15"
+  },
+  {
+    "customerId": "C008",
+    "transactionId": "T034",
+    "amount": 52.9,
+    "date": "2025-06-25"
+  },
+  {
+    "customerId": "C009",
+    "transactionId": "T035",
+    "amount": 209.9,
+    "date": "2025-06-03"
+  },
+  {
+    "customerId": "C009",
+    "transactionId": "T036",
+    "amount": 247.89,
+    "date": "2025-06-03"
+  },
+  {
+    "customerId": "C009",
+    "transactionId": "T037",
+    "amount": 68.94,
+    "date": "2025-08-07"
+  },
+  {
+    "customerId": "C009",
+    "transactionId": "T038",
+    "amount": 282.23,
+    "date": "2025-09-05"
+  },
+  {
+    "customerId": "C009",
+    "transactionId": "T039",
+    "amount": 161.29,
+    "date": "2025-07-16"
+  },
+  {
+    "customerId": "C010",
+    "transactionId": "T040",
+    "amount": 83.78,
+    "date": "2025-06-09"
+  },
+  {
+    "customerId": "C010",
+    "transactionId": "T041",
+    "amount": 288.95,
+    "date": "2025-08-30"
+  },
+  {
+    "customerId": "C010",
+    "transactionId": "T042",
+    "amount": 291.64,
+    "date": "2025-07-03"
+  },
+  {
+    "customerId": "C011",
+    "transactionId": "T043",
+    "amount": 167.31,
+    "date": "2025-08-22"
+  },
+  {
+    "customerId": "C011",
+    "transactionId": "T044",
+    "amount": 194.19,
+    "date": "2025-07-30"
+  },
+  {
+    "customerId": "C011",
+    "transactionId": "T045",
+    "amount": 95.85,
+    "date": "2025-06-15"
+  },
+  {
+    "customerId": "C012",
+    "transactionId": "T046",
+    "amount": 281.17,
+    "date": "2025-09-10"
+  },
+  {
+    "customerId": "C012",
+    "transactionId": "T047",
+    "amount": 173.18,
+    "date": "2025-06-26"
+  },
+  {
+    "customerId": "C012",
+    "transactionId": "T048",
+    "amount": 117.37,
+    "date": "2025-08-27"
+  },
+  {
+    "customerId": "C012",
+    "transactionId": "T049",
+    "amount": 224.61,
+    "date": "2025-08-29"
+  },
+  {
+    "customerId": "C012",
+    "transactionId": "T050",
+    "amount": 81.13,
+    "date": "2025-08-21"
+  },
+  {
+    "customerId": "C013",
+    "transactionId": "T051",
+    "amount": 31.23,
+    "date": "2025-09-09"
+  },
+  {
+    "customerId": "C013",
+    "transactionId": "T052",
+    "amount": 157.82,
+    "date": "2025-08-07"
+  },
+  {
+    "customerId": "C013",
+    "transactionId": "T053",
+    "amount": 180.94,
+    "date": "2025-07-22"
+  },
+  {
+    "customerId": "C014",
+    "transactionId": "T054",
+    "amount": 71.87,
+    "date": "2025-08-22"
+  },
+  {
+    "customerId": "C014",
+    "transactionId": "T055",
+    "amount": 236.0,
+    "date": "2025-07-23"
+  },
+  {
+    "customerId": "C014",
+    "transactionId": "T056",
+    "amount": 171.37,
+    "date": "2025-06-08"
+  },
+  {
+    "customerId": "C014",
+    "transactionId": "T057",
+    "amount": 247.56,
+    "date": "2025-07-03"
+  },
+  {
+    "customerId": "C015",
+    "transactionId": "T058",
+    "amount": 134.4,
+    "date": "2025-08-15"
+  },
+  {
+    "customerId": "C015",
+    "transactionId": "T059",
+    "amount": 275.04,
+    "date": "2025-09-12"
+  },
+  {
+    "customerId": "C015",
+    "transactionId": "T060",
+    "amount": 265.86,
+    "date": "2025-06-23"
+  },
+  {
+    "customerId": "C015",
+    "transactionId": "T061",
+    "amount": 250.05,
+    "date": "2025-09-10"
+  },
+  {
+    "customerId": "C015",
+    "transactionId": "T062",
+    "amount": 143.45,
+    "date": "2025-07-08"
+  }
+]
