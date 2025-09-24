@@ -7,18 +7,16 @@ import { fetchTransactions } from "./api/api";
 import { calculateRewardPoints } from "./utils/rewardCalculator";
 import { MONTHS } from "./constants/appConstants";
 import logger from "./logger";
+import { getLastThreeMonths } from "./utils/getLastThreeMonths";
 
 const App = () => {
   const [transactions, setTransactions] = useState([]);
   const [selectedCustomerId, setSelectedCustomerId] = useState("");
-  const [selectedMonth, setSelectedMonth] = useState(
-    MONTHS[new Date().getMonth()]
-  );
-  const [selectedYear, setSelectedYear] = useState(2025);
+  const [selectedMonth, setSelectedMonth] = useState("");
+  const [selectedYear, setSelectedYear] = useState("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  // Fetch data
   useEffect(() => {
     logger.info("App mounted. Fetching transactions...");
     const loadData = async () => {
@@ -27,6 +25,11 @@ const App = () => {
         logger.info(`Fetched ${data.length} transactions`);
         setTransactions(data);
         setSelectedCustomerId(data[0]?.customerId || "");
+
+        // Set default month/year only once
+        const lastThreeMonths = getLastThreeMonths();
+        setSelectedMonth((prev) => prev || lastThreeMonths[0].month);
+        setSelectedYear((prev) => prev || lastThreeMonths[0].year);
       } catch (err) {
         logger.error("Failed to fetch transactions", err);
         setError("Failed to load transactions");
@@ -37,46 +40,49 @@ const App = () => {
     loadData();
   }, []);
 
-  // Filter transactions for selected customer
   const customerTransactions = transactions.filter(
-    (tx) => tx.customerId === selectedCustomerId
+    (transaction) => transaction.customerId === selectedCustomerId
   );
 
-  // Monthly reward calculation
-  const monthlyRewards = {};
-  let totalRewards = 0;
-
-  customerTransactions.forEach((tx) => {
-    const date = new Date(tx.date);
-    const month = MONTHS[date.getMonth()];
-    const year = date.getFullYear();
-    const key = `${month}-${year}`;
-    const points = calculateRewardPoints(tx.amount);
-
-    if (!monthlyRewards[key]) monthlyRewards[key] = 0;
-    monthlyRewards[key] += points;
-    totalRewards += points;
-  });
-
-  // Filter for selected month/year
-  const filteredTransactions = customerTransactions.filter((tx) => {
-    const date = new Date(tx.date);
+  const filteredTransactions = customerTransactions.filter((transaction) => {
+    const date = new Date(transaction.date);
     return (
       MONTHS[date.getMonth()] === selectedMonth &&
       date.getFullYear() === selectedYear
     );
   });
 
+  const lastThreeMonths = getLastThreeMonths();
+  const monthlyRewards = {};
+  let totalRewards = 0;
+
+  customerTransactions.forEach((transaction) => {
+    const date = new Date(transaction.date);
+    const month = MONTHS[date.getMonth()];
+    const year = date.getFullYear();
+    const key = `${month}-${year}`;
+
+    const isRecentMonth = lastThreeMonths.some(
+      (m) => m.month === month && m.year === year
+    );
+
+    if (isRecentMonth) {
+      const points = calculateRewardPoints(transaction.amount);
+      if (!monthlyRewards[key]) monthlyRewards[key] = 0;
+      monthlyRewards[key] += points;
+      totalRewards += points;
+    }
+  });
+
   if (loading) return <div>Loading...</div>;
   if (error) return <div>{error}</div>;
 
-  // Extract unique customers for dropdown
   const uniqueCustomers = Array.from(
-    new Set(transactions.map((tx) => tx.customerId))
+    new Set(transactions.map((transaction) => transaction.customerId))
   ).map((id) => ({ customerId: id }));
 
   return (
-    <div>
+    <>
       <h1
         style={{
           backgroundColor: "rebeccapurple",
@@ -87,6 +93,7 @@ const App = () => {
       >
         Customer Reward Application
       </h1>
+
       <CustomerList
         customers={uniqueCustomers}
         selectedCustomerId={selectedCustomerId}
@@ -106,7 +113,7 @@ const App = () => {
       />
 
       <TransactionTable transactions={filteredTransactions} />
-    </div>
+    </>
   );
 };
 

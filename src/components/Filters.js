@@ -39,6 +39,8 @@ const Filters = ({
 };
 
 Filters.propTypes = {
+  selectedMonth: PropTypes.string.isRequired,
+  selectedYear: PropTypes.number.isRequired,
   onMonthChange: PropTypes.func.isRequired,
   onYearChange: PropTypes.func.isRequired,
 };

@@ -6,6 +6,7 @@ const PaginationContainer = styled.div`
   display: flex;
   justify-content: center;
   margin: 20px 0;
+  flex-wrap: wrap;
 `;
 
 const PageButton = styled.button`
@@ -24,9 +25,24 @@ const PageButton = styled.button`
 `;
 
 const Pagination = ({ currentPage, totalPages, onPageChange }) => {
+  const maxVisiblePages = 5;
   const pages = [];
 
-  for (let i = 1; i <= totalPages; i++) {
+  const startPage = Math.max(1, currentPage - Math.floor(maxVisiblePages / 2));
+  const endPage = Math.min(totalPages, startPage + maxVisiblePages - 1);
+
+  if (startPage > 1) {
+    pages.push(
+      <PageButton key="first" onClick={() => onPageChange(1)}>
+        1
+      </PageButton>
+    );
+    if (startPage > 2) {
+      pages.push(<span key="start-ellipsis">...</span>);
+    }
+  }
+
+  for (let i = startPage; i <= endPage; i++) {
     pages.push(
       <PageButton
         key={i}
@@ -34,6 +50,17 @@ const Pagination = ({ currentPage, totalPages, onPageChange }) => {
         onClick={() => onPageChange(i)}
       >
         {i}
+      </PageButton>
+    );
+  }
+
+  if (endPage < totalPages) {
+    if (endPage < totalPages - 1) {
+      pages.push(<span key="end-ellipsis">...</span>);
+    }
+    pages.push(
+      <PageButton key="last" onClick={() => onPageChange(totalPages)}>
+        {totalPages}
       </PageButton>
     );
   }

@@ -2,16 +2,17 @@ import React, { useState } from "react";
 import Pagination from "./Pagination";
 import { calculateRewardPoints } from "../utils/rewardCalculator";
 import { Container, Table, TableRow } from "../styles/styledComponents";
+import PropTypes from "prop-types";
 
-const itemsPerPage = 10;
+const ITEMS_PER_PAGE = 10;
 
 const TransactionTable = ({ transactions }) => {
   const [currentPage, setCurrentPage] = useState(1);
 
-  const totalPages = Math.ceil(transactions.length / itemsPerPage);
+  const totalPages = Math.ceil(transactions.length / ITEMS_PER_PAGE);
   const paginatedTransactions = transactions.slice(
-    (currentPage - 1) * itemsPerPage,
-    currentPage * itemsPerPage
+    (currentPage - 1) * ITEMS_PER_PAGE,
+    currentPage * ITEMS_PER_PAGE
   );
 
   if (transactions.length === 0) {
@@ -46,6 +47,17 @@ const TransactionTable = ({ transactions }) => {
       />
     </Container>
   );
+};
+
+TransactionTable.propTypes = {
+  transactions: PropTypes.arrayOf(
+    PropTypes.shape({
+      transactionId: PropTypes.string.isRequired,
+      date: PropTypes.string.isRequired,
+      amount: PropTypes.number.isRequired,
+      customerId: PropTypes.string,
+    })
+  ).isRequired,
 };
 
 export default TransactionTable;
